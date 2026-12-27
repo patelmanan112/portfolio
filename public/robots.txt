@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://manan-patel-portfolio.vercel.app/sitemap.xml
+Sitemap: https://mananpatel.cv/sitemap.xml
